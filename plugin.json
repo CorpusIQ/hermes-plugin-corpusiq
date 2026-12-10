@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "corpusiq",
+  "version": "0.1.0",
+  "description": "Ask one business question and get an answer drawn from the connected tools (QuickBooks, Stripe, GA4, Search Console, Shopify, ads, CRM), with every number cited to its source. Read-only retrieval.",
+  "author": {
+    "name": "CorpusIQ",
+    "url": "https://www.corpusiq.io"
+  },
+  "homepage": "https://www.corpusiq.io",
+  "repository": "https://github.com/CorpusIQ/hermes-plugin-corpusiq",
+  "license": "MIT",
+  "keywords": [
+    "business-data",
+    "analytics",
+    "connectors",
+    "read-only",
+    "cited-answers",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "corpusiq": {
+          "timeout": 180
+        }
+      }
+    }
+  }
+}
